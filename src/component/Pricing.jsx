@@ -2,8 +2,8 @@ import React from 'react';
 
 const Pricing = () => {
     return (
-        <div className='w-10/12  mx-auto lg:mt-25 '>
-            <h1 className='text-3xl text-center  font-bold'>Simple, Transparent Pricing</h1>
+        <div className='w-10/12  mx-auto lg:mt-25 mt-15  '>
+            <h1 className='lg:text-3xl text-2xl  text-center  font-bold'>Simple, Transparent Pricing</h1>
             <p className='text-sm   text-center mb-5  '> Choose the plan that fits your needs. Upgrade or downgrade anytime.</p>
 
             <section className='grid lg:grid-cols-3 gap-4 '>

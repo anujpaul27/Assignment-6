@@ -3,7 +3,7 @@ import React from 'react';
 const Footer = () => {
     return (
 
-        <footer className="footer lg:mt-10 grid lg:grid-cols-4  bg-base-300 text-base-content p-10">
+        <footer className="footer mt-10 grid lg:grid-cols-4  bg-base-300 text-base-content p-10">
 
             <nav>
                 <h1 className='text-3xl '>DigiTools</h1>

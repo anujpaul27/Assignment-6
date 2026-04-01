@@ -14,7 +14,7 @@ const App = () => {
     <div >
       <Navbar/>
       <Hero/>
-      <TrustedCard/>
+
       <PricingCards/>
       <GetStart/>
       <Pricing/>

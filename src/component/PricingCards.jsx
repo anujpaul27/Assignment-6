@@ -118,7 +118,7 @@ const PricingCard = () => {
     <div className='w-10/12 text-center mx-auto lg:mt-15 mt-10  '>
 
       <div>
-        <h1 className='text-4xl font-bold my-2  '>Premium Digital Tools</h1>
+        <h1 className='lg:text-4xl text-2xl  font-bold my-2  '>Premium Digital Tools</h1>
         <p className='lg:w-1/2 mx-auto '>Choose from our curated collection of premium digital products designedto boost your productivity and creativity.</p>
 
         <div className='my-3 '>
@@ -136,7 +136,7 @@ const PricingCard = () => {
               <div className='  rounded-md bg-gray-100  p-2   text-left  lg:w-68  '>
 
                 <div className='py-3 px-5 '>
-                  <div className="flex items-center lg:gap-30">
+                  <div className="flex items-center gap-30  ">
                     <img
                       className="w-10 h-10 rounded-full object-cover"
                       src={val.logo}

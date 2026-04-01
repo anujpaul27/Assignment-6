@@ -21,7 +21,7 @@ const Navbar = () => {
 
                     </ul>
                 </div>
-                <a className="text-3xl font-extrabold bg-clip-text text-transparent bg-gradient-to-r from-primary to-secondary py-1 ">DigiTools</a>
+                <a className="lg:text-3xl text-xl  font-extrabold bg-clip-text text-transparent bg-gradient-to-r from-primary to-secondary py-1 ">DigiTools</a>
             </div>
             <div className="navbar-center hidden lg:flex">
                 <ul className="menu menu-horizontal px-1">
