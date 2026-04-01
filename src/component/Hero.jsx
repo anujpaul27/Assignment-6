@@ -22,7 +22,7 @@ const Hero = () => {
 
                 {/* Image section */}
                 <section className='flex-1 mx-auto my-auto  '>
-                    <img src="/src/assets/banner.png" alt="" />
+                    <img src="banner.png" alt="" />
                 </section>
             </div>
             <TrustedCard />
