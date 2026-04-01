@@ -12,7 +12,7 @@ const Hero = () => {
                     software—all in one place. Start creating faster today.
                     Explore Products</p>
                 <div className='flex gap-2 my-2'>
-                    <button className='btn bg-gradient-to-r from-primary to-secondary rounded-full '>Explore Products</button>
+                    <button className='btn text-white  bg-gradient-to-r from-primary to-secondary rounded-full '>Explore Products</button>
                     <button className='btn btn-outline   rounded-full '><PiVideoDuotone />Watch Demo </button>
                     
                 </div>

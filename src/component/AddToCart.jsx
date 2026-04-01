@@ -1,6 +1,7 @@
 import React from 'react';
 
-const AddToCart = () => {
+const AddToCart = ({addToCart}) => {
+    console.log(addToCart);
     return (
         <div>
             
