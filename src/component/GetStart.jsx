@@ -10,17 +10,17 @@ const GetStart = () => {
             {/* Cart */}
             <section className='grid lg:grid-cols-3 gap-5    '>
                 <div className=' bg-base-300 py-8 px-10 rounded-sm   flex flex-col justify-center items-center  '>
-                    <CgProfile className='w-20 h-20  text-pink-600 text-center ' />
+                    <img className='p-3 rounded-full bg-gray-300 ' src="user.png" alt="" />
                     <h1 className='text-xl font-bold '>Create Account </h1>
                     <p>Sign up for free in seconds. No credit card required to get started.</p>
                 </div>
                 <div className='bg-base-300 py-8 px-10 rounded-sm   flex flex-col justify-center items-center  '>
-                    <CgProfile className='w-20 h-20  text-pink-600 text-center ' />
+                    <img className='p-3 rounded-full bg-gray-300 ' src="package.png" alt="" />
                     <h1 className='text-xl font-bold '>Choose Products </h1>
                     <p>Browse our catalog and select the tools that fit your needs.</p>
                 </div>
                 <div className='bg-base-300 py-8 px-10 rounded-sm   flex flex-col justify-center items-center  '>
-                    <CgProfile className='w-20 h-20  text-pink-600 text-center ' />
+                    <img className='p-6   rounded-full bg-gray-300 ' src="rocket.png" alt="" />
                     <h1 className='text-xl font-bold '>Start Creating </h1>
                     <p>Download and start using your premium tools immediately.</p>
                 </div>

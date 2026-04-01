@@ -1,5 +1,7 @@
 import React, { useState } from 'react';
 import AddToCart from './AddToCart';
+import { toast, ToastContainer } from 'react-toastify';
+
 const cardInfo = [
   {
     "id": "ds-103",
@@ -80,9 +82,11 @@ const PricingCard = () => {
   const [cartToogle, setCartToogle] = useState('Products')
   const [addToCart, setAddToCart] = useState([])
 
+  
   // Add to Cart
   const BuyNow = (product) => {
     setAddToCart([...addToCart, product])
+    toast('Add to cart success.')
   }
 
   // Remove Carted Element
@@ -92,6 +96,7 @@ const PricingCard = () => {
       return value.id !== product.id
     })
     setAddToCart(newProduct)
+    toast('Remove Successful.')
   }
 
   // Calculate Total Cart Item Price
@@ -150,7 +155,10 @@ const PricingCard = () => {
                     {arPrint(val.features)}
                   </div>
                 </div>
-                <button onClick={() => BuyNow(val)} className='btn  w-10/12  bg-gradient-to-r from-primary to-secondary text-white   mx-auto flex rounded-full   '>Buy Now</button>
+                <button onClick={() => {
+                  BuyNow(val)
+                }} className='btn  w-10/12  bg-gradient-to-r from-primary to-secondary text-white   mx-auto flex rounded-full   '>Buy Now</button>
+                
               </div>
             )
           }
@@ -188,7 +196,9 @@ const PricingCard = () => {
                 <p>Total</p>
                 <p>${CalculateTotal(addToCart)}</p>
               </div>
-              <button onClick={()=> setAddToCart([])} className='btn w-full text-center  bg-gradient-to-r from-primary to-secondary text-white '>Proceed to Checkout</button>
+              <button onClick={() => {setAddToCart([])
+                toast('Order Complete.')
+              }} className='btn w-full text-center  bg-gradient-to-r from-primary to-secondary text-white '>Proceed to Checkout</button>
             </div>
           }
         </div>

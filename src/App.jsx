@@ -8,6 +8,7 @@ import GetStart from './component/GetStart';
 import Pricing from './component/Pricing';
 import Footer from './component/Footer';
 
+
 const App = () => {
   return (
     <div >
